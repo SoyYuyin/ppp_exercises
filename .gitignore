@@ -1,0 +1,14 @@
+# Ignore everything
+*
+
+# But keep directories
+!*/
+
+# Keep C++ source and headers
+!*.cpp
+!*.h
+
+# Keep README and git files
+!README*
+!.gitignore
+
